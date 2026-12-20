@@ -12,4 +12,12 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  vite: {
+    server: {
+      allowedHosts: ["shiv-malhar-website.onrender.com"],
+    },
+    preview: {
+      allowedHosts: ["shiv-malhar-website.onrender.com"],
+    },
+  },
 });
