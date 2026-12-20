@@ -2,13 +2,8 @@
 
 Create a new project with Lovable Database enabled.
 
-This project was built with [Lovable](https://lovable.dev).
+**Live app**: https://shiv-malhar-website.onrender.com
 
-**Live app**: https://shiv-malhar-web.lovable.app
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d03e395f-5b07-4337-94f5-d22cb25ec887).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
 - **Stay in sync**: every change made in Lovable is committed straight to this repository.
